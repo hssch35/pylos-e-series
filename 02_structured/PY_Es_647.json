@@ -1,0 +1,17 @@
+{
+  "tablet_id": "PY Es 647",
+  "series": "Es",
+  "metadata": {
+    "Findspot": "Room 7 (7.5258, 5342)",
+    "Scribe": "1",
+    "Palmprint": "—",
+    "Chronology": "LH III B2",
+    "Inv. No.": "National Archaeological M. Athens 12587"
+  },
+  "lines": [
+    ".1               o-po-ro-me-no   ,   po-se-da-o-ne   do-so-mo        GRA   1   T   7",
+    ".2          *34-ke-te-si   ,   do-so-mo                                                      GRA        T   1   V   2",
+    ".3          we-da-ne-we   do-so-mo                                                              GRA        T   1   V   2",
+    ".4          di-wi-je-we   ,   do-so-mo                                                        GRA        T   1   V   2"
+  ]
+}
